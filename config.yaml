@@ -1,0 +1,5 @@
+app:
+  name: "BlogManagement"
+  mode: "dev"
+  port: 8080
+  token_expiration: 8
